@@ -1,0 +1,51 @@
+
+body {
+    background-color: #f5f0ff;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    padding: 30px;
+}
+
+/* Main container */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Main heading */
+.hero {
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #7046a5;
+    font-size: 40px;
+}
+
+h2 {
+    color: #8957bd;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+.skills-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skills-list p {
+    margin: 0;
+}
